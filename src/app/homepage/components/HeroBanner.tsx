@@ -76,8 +76,8 @@ const HeroBanner = ({ currentLanguage }: HeroBannerProps) => {
             <div className="relative">
               <div className="relative z-10 bg-white rounded-2xl shadow-elevation-3 p-8">
                 <AppImage
-                  src="https://images.unsplash.com/photo-1713470812508-c276021f1b93?auto=format&fit=crop&w=800&q=80"
-                  alt="Modern laptop computer with colorful screen display showing technology interface"
+                  src="https://images.unsplash.com/photo-1597673030062-0a0f1a801a31?auto=format&fit=crop&crop=entropy&w=1200&h=675&q=85"
+                  alt="Front-facing silver laptop on a desk in a bright modern office"
                   className="w-full h-64 object-cover rounded-lg" />
 
                 {/* Floating Cards */}

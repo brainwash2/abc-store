@@ -166,7 +166,7 @@ const ProductShowcase = ({ currentLanguage }: ProductShowcaseProps) => {
                   <div className="relative h-72 p-8 flex items-center justify-center bg-gradient-to-b from-slate-50 to-white">
                     <Link href={`/product-details/${product.id}`} className="w-full h-full flex items-center justify-center">
                       <motion.img 
-                        src={product.image_url || 'https://via.placeholder.com/300'} 
+                        src={product.image_url || '/images/image-unavailable.svg'} 
                         alt={product.name}
                         className="max-h-full max-w-full object-contain drop-shadow-md z-10"
                         whileHover={{ scale: 1.15, rotate: -2, y: -5 }}

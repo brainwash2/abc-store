@@ -33,7 +33,7 @@ function AppImage({
     fill = false,
     sizes,
     onClick,
-    fallbackSrc = 'https://via.placeholder.com/400?text=No+Image', // Default fallback
+    fallbackSrc = '/images/image-unavailable.svg', // Local fallback avoids a third-party dependency
     ...props
 }: AppImageProps) {
     // FIX: Ensure we always have a string, even if src is null

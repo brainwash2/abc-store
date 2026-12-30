@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: ["Informatique", "Algérie", "PC Gamer", "MacBook", "Tech", "Vente en ligne"],
   authors: [{ name: "ABC Informatique" }],
   icons: {
-    icon: '/favicon.ico',
+    icon: '/favicon.svg',
   },
 };
 
